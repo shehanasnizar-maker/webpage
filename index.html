@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Graphics Card Showcase</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(90deg,#1e293b,#0f172a);
+      padding:20px 60px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      border-bottom:2px solid #334155;
+    }
+
+    header h1{
+      color:#38bdf8;
+      font-size:2rem;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#38bdf8;
+    }
+
+    .hero{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:80px 60px;
+      flex-wrap:wrap;
+    }
+
+    .hero-text{
+      max-width:500px;
+    }
+
+    .hero-text h2{
+      font-size:3rem;
+      margin-bottom:20px;
+      color:#38bdf8;
+    }
+
+    .hero-text p{
+      margin-bottom:25px;
+      color:#cbd5e1;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:12px 24px;
+      background:#38bdf8;
+      color:#0f172a;
+      text-decoration:none;
+      border-radius:8px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#0ea5e9;
+      transform:scale(1.05);
+    }
+
+    .hero img{
+      width:450px;
+      max-width:100%;
+      border-radius:15px;
+      box-shadow:0 0 25px rgba(56,189,248,0.4);
+    }
+
+    .specs{
+      padding:60px;
+      background:#111827;
+    }
+
+    .specs h2{
+      text-align:center;
+      margin-bottom:40px;
+      color:#38bdf8;
+      font-size:2.5rem;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#1e293b;
+      padding:25px;
+      border-radius:12px;
+      transition:0.3s;
+      border:1px solid #334155;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 0 20px rgba(56,189,248,0.3);
+    }
+
+    .card h3{
+      margin-bottom:15px;
+      color:#38bdf8;
+    }
+
+    .card p{
+      color:#cbd5e1;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      background:#020617;
+      color:#94a3b8;
+      border-top:1px solid #334155;
+    }
+
+    @media(max-width:768px){
+      .hero{
+        text-align:center;
+        justify-content:center;
+      }
+
+      .hero-text{
+        margin-bottom:40px;
+      }
+
+      header{
+        flex-direction:column;
+      }
+
+      nav{
+        margin-top:15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>GPU Tech</h1>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">Specs</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+
+    <div class="hero-text">
+      <h2>Next Generation Graphics Cards</h2>
+
+      <p>
+        Experience ultra-fast performance, ray tracing, and AI-powered graphics
+        with the latest GPU technology built for gamers and creators.
+      </p>
+
+      <a href="#" class="btn">Shop Now</a>
+    </div>
+
+    <img 
+      src="https://images.unsplash.com/photo-1591488320449-011701bb6704?q=80&w=1200&auto=format&fit=crop"
+      alt="Graphics Card"
+    />
+
+  </section>
+
+  <section class="specs">
+
+    <h2>Featured Specifications</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Ray Tracing</h3>
+        <p>
+          Realistic lighting, reflections, and shadows for immersive gameplay.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>16GB GDDR6X</h3>
+        <p>
+          High-speed memory for smooth multitasking and 4K gaming performance.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>AI Acceleration</h3>
+        <p>
+          Advanced AI cores boost rendering speed and image quality.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Ultra Cooling</h3>
+        <p>
+          Triple-fan thermal design keeps temperatures low under heavy load.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2026 GPU Tech | High Performance Graphics Solutions</p>
+  </footer>
+
+</body>
+</html>
